@@ -1,0 +1,36 @@
+# Logs
+logs
+*.log
+
+# Environment variables (secrets)
+.env
+
+# Python virtual environments
+venv/
+.env_venv/
+.venv/
+ENV/
+env/
+interview/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Build / dist
+build/
+dist/
+*.egg-info/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
